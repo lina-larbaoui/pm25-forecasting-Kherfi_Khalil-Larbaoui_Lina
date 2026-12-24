@@ -1,0 +1,4 @@
+Model,plateau_pct
+Random Forest,10
+XGBoost,10
+Stacking,10

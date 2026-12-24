@@ -1,0 +1,26 @@
+feature,source,formula,purpose,available,risk,indicator
+temperature_celsius_lag_1d,temperature_celsius,x(t-1),Thermal conditions,Published by J,Delayed release or gap,False
+pressure_mb_lag_1d,pressure_mb,x(t-1),Pressure regime,Published by J,Delayed release or gap,False
+wind_u_lag_1d,wind_u,x(t-1),East-west transport,Published by J,Delayed release or gap,False
+wind_v_lag_1d,wind_v,x(t-1),North-south transport,Published by J,Delayed release or gap,False
+AOD_lag_1d,AOD,x(t-1),Aerosol load,Published by J,Delayed release or gap,False
+NO2_lag_1d,NO2,x(t-1),Combustion proxy,Published by J,Delayed release or gap,True
+CO_lag_1d,CO,x(t-1),Combustion proxy,Published by J,Delayed release or gap,True
+O3_lag_1d,O3,x(t-1),Oxidant conditions,Published by J,Delayed release or gap,True
+pm25_lag_1d,target,PM(t-1),Local persistence,Observed by J,Held-out label if history unavailable,True
+temperature_celsius_lag_3d,temperature_celsius,x(t-3),Thermal conditions,Published by J,Delayed release or gap,False
+pressure_mb_lag_3d,pressure_mb,x(t-3),Pressure regime,Published by J,Delayed release or gap,False
+wind_u_lag_3d,wind_u,x(t-3),East-west transport,Published by J,Delayed release or gap,False
+wind_v_lag_3d,wind_v,x(t-3),North-south transport,Published by J,Delayed release or gap,False
+AOD_lag_3d,AOD,x(t-3),Aerosol load,Published by J,Delayed release or gap,False
+NO2_lag_3d,NO2,x(t-3),Combustion proxy,Published by J,Delayed release or gap,True
+CO_lag_3d,CO,x(t-3),Combustion proxy,Published by J,Delayed release or gap,True
+O3_lag_3d,O3,x(t-3),Oxidant conditions,Published by J,Delayed release or gap,True
+temperature_celsius_rolling_3d,temperature_celsius,mean(t-3 to t-1),Recent thermal regime,Three complete days,Including day t,False
+AOD_rolling_3d,AOD,mean(t-3 to t-1),Sustained aerosol load,Three complete days,Including day t,False
+temperature_diff_1d,temperature_celsius,T(t-1) - T(t-2),Warming or cooling,Two complete days,Wrong time direction,False
+pressure_change_pct_1d,pressure_mb,100 * (P(t-1)-P(t-2))/P(t-2),Relative pressure trend,"Two days, nonzero base",Wrong time direction,False
+month_sin,date,sin(2*pi*(month-1)/12),month cycle,Known before J,None for local calendar,False
+month_cos,date,cos(2*pi*(month-1)/12),month cycle,Known before J,None for local calendar,False
+weekday_sin,date,sin(2*pi*weekday/7),weekday cycle,Known before J,None for local calendar,False
+weekday_cos,date,cos(2*pi*weekday/7),weekday cycle,Known before J,None for local calendar,False

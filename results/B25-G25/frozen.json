@@ -1,0 +1,37 @@
+{
+  "winner": [
+    "optimized",
+    "Stacking"
+  ],
+  "parameters": {
+    "Random Forest": {
+      "n_estimators": 100,
+      "max_depth": 12,
+      "min_samples_split": 2,
+      "max_features": "sqrt",
+      "min_samples_leaf": 2
+    },
+    "XGBoost": {
+      "n_estimators": 100,
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "subsample": 0.85
+    },
+    "Stacking": {
+      "Random Forest": {
+        "n_estimators": 100,
+        "max_depth": 12,
+        "min_samples_split": 2,
+        "max_features": "sqrt",
+        "min_samples_leaf": 4
+      },
+      "XGBoost": {
+        "n_estimators": 100,
+        "learning_rate": 0.05,
+        "max_depth": 6,
+        "subsample": 0.85
+      }
+    }
+  },
+  "code": "5ffa5bb7fa56475be977716a9317c4e68453446bcc0c52162400d5336efc9556"
+}

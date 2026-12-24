@@ -1,0 +1,16 @@
+Protocol,Scheme,Fold,train,validation,before,after,masked_train,masked_validation,prior_validation_used,gap_pm_used,prior_train_used,test_rows,OOF_rows
+official,temporal,0,3531,3433,25,32,0,0,2232,1,0,0,3063
+official,temporal,1,6949,4215,25,32,0,0,2468,4,0,0,5869
+official,temporal,2,11153,6005,25,32,0,0,3441,27,0,0,9409
+official,temporal,3,17180,6140,25,32,0,0,4087,0,0,0,14969
+official,temporal,4,23295,7847,25,32,0,0,5716,12,0,0,20408
+official,spatial,0,24947,6225,25,32,0,0,4053,0,0,0,24947
+official,spatial,1,24940,6232,25,32,0,0,4161,0,0,0,24940
+official,spatial,2,24925,6247,25,32,0,0,4129,0,0,0,24925
+official,spatial,3,24927,6245,25,32,0,0,4022,0,0,0,24927
+official,spatial,4,24949,6223,25,32,0,0,4044,0,0,0,24949
+official,standard,0,24937,6235,25,32,3309,797,0,0,3255,0,24937
+official,standard,1,24937,6235,25,32,3269,812,0,0,3231,0,24937
+official,standard,2,24938,6234,25,32,3227,824,0,0,3289,0,24938
+official,standard,3,24938,6234,25,32,3268,815,0,0,3219,0,24938
+official,standard,4,24938,6234,25,32,3224,864,0,0,3303,0,24938

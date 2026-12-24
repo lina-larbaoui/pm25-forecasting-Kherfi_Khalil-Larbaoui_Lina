@@ -1,0 +1,18 @@
+field,role
+row_id,Join and audit
+date,Calendar and ordering
+fold,Partition
+set,Partition
+id,Station history and grouping
+latitude,Spatial audit only
+longitude,Spatial audit only
+temperature_celsius,Past atmospheric input
+pressure_mb,Past atmospheric input
+wind_u,Past atmospheric input
+wind_v,Past atmospheric input
+NO2,Past atmospheric input
+CO,Past atmospheric input
+O3,Past atmospheric input
+AOD,Past atmospheric input
+sensor_name,Label only
+target,Response and past PM only

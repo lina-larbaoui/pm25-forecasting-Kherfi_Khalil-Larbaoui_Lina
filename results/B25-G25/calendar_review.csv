@@ -1,0 +1,4 @@
+old_feature,source,formula,purpose,decision,available,risk
+month,date,"month(t), 1 to 12",Annual pattern,month_sin and month_cos,Known before J,No future measurement
+day_of_week,date,"weekday(t), Monday = 0",Weekly pattern,weekday_sin and weekday_cos,Known before J,No future measurement
+season,date,(month % 12) // 3 + 1,Seasonal contrast,Remove duplicate month grouping,Known before J,No future measurement
